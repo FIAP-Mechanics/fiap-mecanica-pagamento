@@ -1,0 +1,23 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  rabbitmq:
+    listener:
+      simple:
+        retry:
+          initial-interval: 50ms
+          max-interval: 100ms
+security:
+  jwt:
+    secret: troque-por-uma-secret-com-pelo-menos-32-caracteres
+mercadopago:
+  access-token: token-de-teste
+  webhook-secret: segredo-de-teste
+  notification-url: https://oficina.example/pagamentos/webhook
+notificacao:
+  email-remetente: oficina@example.com
+pagamento:
+  consulta-intervalo: 1h
+  outbox-intervalo: 100ms
+  estorno-retomada: 0s

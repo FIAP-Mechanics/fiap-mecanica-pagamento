@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pagamento-config
+data:
+  MERCADOPAGO_BASE_URL: http://mercadopago-simulado:8090
+  PAGAMENTO_CONSULTA_INTERVALO: 5s
+  MAIL_HOST: mailpit
+  MAIL_PORT: "1025"
+  MAIL_SMTP_AUTH: "false"
+  MAIL_SMTP_STARTTLS_ENABLE: "false"
+  NOTIFICACAO_EMAIL_REMETENTE: oficina@mecanica.local
